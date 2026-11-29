@@ -9,7 +9,7 @@ illustrators: []
 editors:
   - Gibran Alfaro
 description: 'Ketika Indonesia dan Malaysia bersatu di bawah kepemimpinan Bung Arka, keseimbangan kekuatan dunia terguncang. Menguasai kedua sisi Selat Malaka, Nusantara kini memegang kendali atas salah satu jalur perdagangan dan energi paling vital di planet ini. Washington, Beijing, dan New Delhi merespons dengan embargo dan ancaman militer, tetapi mereka tidak menyadari bahwa Nusantara telah mempersiapkan segalanya: jaringan intelijen siber, peperangan elektronik, kapal selam senyap, rudal antikapal, dan ribuan drone tempur. Ketika selat itu ditutup dan perekonomian global mulai lumpuh, negara-negara adidaya dihadapkan pada pilihan mustahil: tunduk pada aturan kekuatan baru atau mempertaruhkan perang yang mungkin tak bisa mereka menangkan. Satu selat. Dua samudra. Satu bangsa yang mengguncang tatanan dunia.'
-image: /uploads/SAMPUL SEDANG DIBUAT.png
+image: /uploads/sampul_nusantara_uber_alles_a5.png
 genres:
   - Action
   - Thriller
