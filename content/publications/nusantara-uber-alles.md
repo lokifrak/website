@@ -14,8 +14,8 @@ genres:
   - Action
   - Thriller
   - Technothriller
-print_isbn: In process
-ebook_isbn: N/A at this time
+print_isbn: 978-634-03-0207-3
+ebook_isbn: In process
 publisher: PT Lokakarya Kreativitas Indonesia FRAK
 pub_city: Jakarta
 pub_year: '2026'
